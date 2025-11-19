@@ -1,0 +1,25 @@
+{
+  "name": "bioid---tcc-websocket-",
+  "version": "1.0.0",
+  "description": "O repositório do servidor do websocket do BIOID, para uso no Render.com",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fabricio-Hipolito-Silva/BIOID---TCC-WebSocket-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Fabricio-Hipolito-Silva/BIOID---TCC-WebSocket-/issues"
+  },
+  "homepage": "https://github.com/Fabricio-Hipolito-Silva/BIOID---TCC-WebSocket-#readme",
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
